@@ -352,8 +352,22 @@
         "conceded": 1,
         "cum_scored": 19,
         "cum_conceded": 11
+      },
+      {
+        "matchweek": 13,
+        "scored": 2,
+        "conceded": 1,
+        "cum_scored": 21,
+        "cum_conceded": 12
+      },
+      {
+        "matchweek": 14,
+        "scored": 0,
+        "conceded": 3,
+        "cum_scored": 21,
+        "cum_conceded": 15
       }
     ]
   },
-  "last_updated": "2026-12-02T06:59:00.436596+00:00"
+  "last_updated": "2026-12-08T21:25:02.195536+00:00"
 }
